@@ -1,0 +1,1 @@
+{ "name": "json-shape", "version": "1.0.0", "description": "Summarize the structure of a JSON file", "bin": {"json-shape": "cli.js"}, "scripts": {"test": "node --test"}, "license": "MIT" }
